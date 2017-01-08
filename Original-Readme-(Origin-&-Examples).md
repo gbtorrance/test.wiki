@@ -1,4 +1,3 @@
-# TestDataCreator
 TestDataCreator (TDC) is a tool designed to help non-technical users easily create complex XML files with nothing more than a basic understanding of Microsoft Excel.
 
 ![screenshot1](https://cloud.githubusercontent.com/assets/16735709/13554422/742b89f0-e375-11e5-9f1a-1164e6ebb730.JPG)
